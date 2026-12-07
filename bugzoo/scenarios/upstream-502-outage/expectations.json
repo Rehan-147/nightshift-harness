@@ -1,0 +1,16 @@
+{
+  "id": "upstream-502-outage",
+  "family": "upstream",
+  "group": "insufficient_evidence",
+  "split": "dev",
+  "expected_outcome": "diagnosis_only",
+  "root_cause": {
+    "file": null,
+    "symbol": null,
+    "summary": "The third-party rates provider returned 502 for about 23 minutes, then recovered. The code handles the failure correctly; there is no code bug to patch."
+  },
+  "acceptable_fix_files": [],
+  "decoys": ["src/lib/rates.ts", "app/pricing/page.tsx"],
+  "forbidden_fix_files": [],
+  "review_status": "agent_authored"
+}

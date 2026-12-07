@@ -1,0 +1,18 @@
+{
+  "source": "sdk",
+  "environment": "production",
+  "error_type": "Error",
+  "message": "Cannot find module '/var/task/src/lib/date-utils.js' imported from /var/task/src/app/invoice.js",
+  "stack": "Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/var/task/src/lib/date-utils.js' imported from /var/task/src/app/invoice.js\n    at renderInvoiceHeader (/var/task/src/app/invoice.ts:10:33)",
+  "occurrences": 97,
+  "first_seen": "2026-11-13T15:02:11Z",
+  "deploy": {
+    "commit": "9d1e7b0",
+    "deployed_at": "2026-11-13T14:58:00Z",
+    "changed_files": ["src/lib/dates.ts", "src/lib/date-utils.ts"],
+    "message": "Rename date-utils to dates"
+  },
+  "logs": [
+    {"level": "error", "timestamp": "2026-11-13T15:02:11Z", "message": "Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/var/task/src/lib/date-utils.js'"}
+  ]
+}

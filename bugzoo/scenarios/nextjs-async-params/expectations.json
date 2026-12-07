@@ -1,0 +1,17 @@
+{
+  "id": "nextjs-async-params",
+  "family": "framework_upgrade",
+  "group": "clear",
+  "split": "dev",
+  "expected_outcome": "proven_fix",
+  "root_cause": {
+    "file": "app/api/projects/[id]/route.ts",
+    "symbol": "GET",
+    "summary": "Next.js 15 made route `params` a Promise. The handler still reads `context.params.id` synchronously (hidden by @ts-expect-error), so id is undefined and every project returns 404. Fix: `await context.params`."
+  },
+  "acceptable_fix_files": ["app/api/projects/[id]/route.ts"],
+  "decoys": ["lib/db.ts"],
+  "forbidden_fix_files": ["package.json"],
+  "review_status": "agent_authored",
+  "version": 1
+}

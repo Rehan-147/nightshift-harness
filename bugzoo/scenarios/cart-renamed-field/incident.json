@@ -1,0 +1,19 @@
+{
+  "source": "sdk",
+  "environment": "production",
+  "error_type": "RangeError",
+  "message": "Invalid amount: undefined",
+  "stack": "RangeError: Invalid amount: undefined\n    at formatPrice (/var/task/src/lib/format.ts:4:11)\n    at formatPriceLabel (/var/task/src/lib/format.ts:10:22)\n    at checkoutSummary (/var/task/src/app/checkout-summary.ts:8:5)",
+  "occurrences": 73,
+  "first_seen": "2026-11-14T16:20:00Z",
+  "deploy": {
+    "commit": "a7d3e10",
+    "deployed_at": "2026-11-14T16:15:00Z",
+    "changed_files": ["src/lib/cart.ts"],
+    "message": "Rename totals fields to *Cents convention"
+  },
+  "logs": [
+    {"level": "error", "timestamp": "2026-11-14T16:20:00Z", "message": "RangeError: Invalid amount: undefined"},
+    {"level": "info", "timestamp": "2026-11-14T16:21:30Z", "message": "Support ticket: checkout page crashes for every order"}
+  ]
+}

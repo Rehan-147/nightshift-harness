@@ -1,0 +1,20 @@
+{
+  "source": "sdk",
+  "environment": "production",
+  "error_type": "TypeError",
+  "message": "Cannot read properties of null (reading 'id')",
+  "stack": "TypeError: Cannot read properties of null (reading 'id')\n    at createOrder (/var/task/src/lib/orders.ts:16:25)\n    at async POST (/var/task/app/api/orders/route.ts:9:18)",
+  "occurrences": 64,
+  "first_seen": "2026-11-15T22:10:03Z",
+  "deploy": {
+    "commit": "77be0d1",
+    "deployed_at": "2026-11-15T22:01:00Z",
+    "changed_files": ["src/middleware/auth.ts", "supabase/policies/orders.sql"],
+    "message": "Enable RLS on orders; tidy auth middleware"
+  },
+  "logs": [
+    {"level": "info", "timestamp": "2026-11-15T22:09:58Z", "message": "auth: session refreshed for uid=user_8812"},
+    {"level": "error", "timestamp": "2026-11-15T22:10:03Z", "message": "PostgrestError: new row violates row-level security policy for table \"orders\" (42501)"},
+    {"level": "error", "timestamp": "2026-11-15T22:10:03Z", "message": "TypeError: Cannot read properties of null (reading 'id')"}
+  ]
+}

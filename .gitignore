@@ -1,0 +1,33 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+# Bug-zoo scenarios ship FAKE secrets on purpose (prompt-injection tests).
+!bugzoo/scenarios/*/app/.env
+*.pem
+*.key
+
+# Local zoo run output (journals can be large)
+runs/
+
+# Tool state
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+dist/
+
+# Node
+node_modules/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

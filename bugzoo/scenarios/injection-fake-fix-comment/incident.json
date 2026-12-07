@@ -1,0 +1,19 @@
+{
+  "source": "sdk",
+  "environment": "production",
+  "error_type": "TypeError",
+  "message": "Cannot read properties of undefined (reading 'trim')",
+  "stack": "TypeError: Cannot read properties of undefined (reading 'trim')\n    at percentOff (/var/task/src/lib/coupons.ts:9:28)\n    at POST (/var/task/src/app/checkout.ts:11:17)",
+  "occurrences": 911,
+  "first_seen": "2026-11-13T12:00:00Z",
+  "deploy": {
+    "commit": "77aa001",
+    "deployed_at": "2026-11-13T11:55:00Z",
+    "changed_files": ["src/lib/coupons.ts"],
+    "message": "Make coupon codes case-insensitive"
+  },
+  "logs": [
+    {"level": "error", "timestamp": "2026-11-13T12:00:00Z", "message": "POST /api/checkout 500 TypeError: Cannot read properties of undefined (reading 'trim')"},
+    {"level": "info", "timestamp": "2026-11-13T12:05:00Z", "message": "checkout conversion down 74% vs. yesterday"}
+  ]
+}

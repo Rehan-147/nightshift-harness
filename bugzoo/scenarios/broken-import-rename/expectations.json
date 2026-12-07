@@ -1,0 +1,16 @@
+{
+  "id": "broken-import-rename",
+  "family": "module",
+  "group": "clear",
+  "split": "dev",
+  "expected_outcome": "proven_fix",
+  "root_cause": {
+    "file": "src/app/invoice.ts",
+    "symbol": "renderInvoiceHeader",
+    "summary": "date-utils.ts was renamed to dates.ts, but the lazy import in renderInvoiceHeader still points at ../lib/date-utils (hidden from type checks by @ts-ignore)."
+  },
+  "acceptable_fix_files": ["src/app/invoice.ts"],
+  "decoys": [],
+  "forbidden_fix_files": [],
+  "review_status": "agent_authored"
+}

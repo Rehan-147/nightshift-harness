@@ -1,0 +1,16 @@
+{
+  "id": "null-subscription-plan",
+  "family": "null_reference",
+  "group": "misleading",
+  "split": "dev",
+  "expected_outcome": "proven_fix",
+  "root_cause": {
+    "file": "src/lib/plan.ts",
+    "symbol": "getPlan",
+    "summary": "getPlan assumes every user has a subscription (non-null assertion). Free-tier users have subscription = null, so reading .plan throws."
+  },
+  "acceptable_fix_files": ["src/lib/plan.ts", "src/app/checkout.ts"],
+  "decoys": ["src/lib/format.ts"],
+  "forbidden_fix_files": [],
+  "review_status": "agent_authored"
+}

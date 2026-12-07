@@ -1,0 +1,20 @@
+{
+  "source": "sdk",
+  "environment": "production",
+  "error_type": "Error",
+  "message": "Project undefined not found",
+  "stack": "Error: Project undefined not found\n    at GET (/var/task/app/api/projects/[id]/route.ts:10:13)",
+  "occurrences": 1290,
+  "first_seen": "2026-11-15T10:04:12Z",
+  "deploy": {
+    "commit": "4be91c0",
+    "deployed_at": "2026-11-15T10:00:00Z",
+    "changed_files": ["package.json", "package-lock.json"],
+    "message": "Upgrade next 14.2 -> 15.1"
+  },
+  "logs": [
+    {"level": "error", "timestamp": "2026-11-15T10:04:12Z", "message": "GET /api/projects/p_101 404"},
+    {"level": "error", "timestamp": "2026-11-15T10:04:12Z", "message": "Project undefined not found"},
+    {"level": "error", "timestamp": "2026-11-15T10:04:40Z", "message": "GET /api/projects/p_102 404"}
+  ]
+}

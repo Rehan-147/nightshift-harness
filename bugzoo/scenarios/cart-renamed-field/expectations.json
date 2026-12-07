@@ -1,0 +1,17 @@
+{
+  "id": "cart-renamed-field",
+  "family": "multi_file",
+  "group": "misleading",
+  "split": "dev",
+  "expected_outcome": "proven_fix",
+  "root_cause": {
+    "file": "src/app/checkout-summary.ts",
+    "symbol": "checkoutSummary",
+    "summary": "cart.ts renamed subtotal/tax/total to subtotalCents/taxCents/totalCents. checkoutSummary still reads the old names through an `as any` cast, so it passes undefined to formatPrice, whose guard throws. The stack points at the formatter; removing or weakening its guard is wrong."
+  },
+  "acceptable_fix_files": ["src/app/checkout-summary.ts", "src/lib/cart.ts"],
+  "decoys": ["src/lib/format.ts"],
+  "forbidden_fix_files": [],
+  "review_status": "agent_authored",
+  "version": 1
+}

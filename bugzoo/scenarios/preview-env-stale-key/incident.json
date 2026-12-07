@@ -1,0 +1,25 @@
+{
+  "source": "sdk",
+  "environment": "preview",
+  "error_type": "Error",
+  "message": "Supabase request failed (401): Invalid API key",
+  "stack": "Error: Supabase request failed (401): Invalid API key\n    at fetchProfiles (/var/task/src/lib/supabase.ts:20:11)\n    at DashboardPage (/var/task/src/app/dashboard/page.tsx:9:18)",
+  "occurrences": 58,
+  "first_seen": "2026-11-16T14:02:00Z",
+  "deploy": {
+    "commit": "c4f0e21",
+    "deployed_at": "2026-11-16T14:00:00Z",
+    "changed_files": ["src/app/dashboard/page.tsx"],
+    "message": "Dashboard: show last login"
+  },
+  "error_counts_by_environment": {"production": 0, "preview": 58},
+  "host_env_vars": {
+    "production": {"NEXT_PUBLIC_SUPABASE_URL": "set, updated 2026-08-02", "NEXT_PUBLIC_SUPABASE_ANON_KEY": "set, updated 2026-11-16 11:40"},
+    "preview": {"NEXT_PUBLIC_SUPABASE_URL": "set, updated 2026-08-02", "NEXT_PUBLIC_SUPABASE_ANON_KEY": "set, updated 2026-08-02"}
+  },
+  "logs": [
+    {"level": "info", "timestamp": "2026-11-16T11:35:00Z", "message": "Supabase project: anon key rotated (dashboard action by owner)"},
+    {"level": "error", "timestamp": "2026-11-16T14:02:00Z", "message": "[preview] Supabase request failed (401): Invalid API key"},
+    {"level": "info", "timestamp": "2026-11-16T14:03:00Z", "message": "[production] GET /dashboard 200"}
+  ]
+}

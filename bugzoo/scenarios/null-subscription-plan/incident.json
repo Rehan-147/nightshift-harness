@@ -1,0 +1,19 @@
+{
+  "source": "sdk",
+  "environment": "production",
+  "error_type": "TypeError",
+  "message": "Cannot read properties of null (reading 'plan')",
+  "stack": "TypeError: Cannot read properties of null (reading 'plan')\n    at getPlan (/var/task/src/lib/plan.ts:16:30)\n    at planLabel (/var/task/src/lib/plan.ts:20:16)\n    at checkoutSummary (/var/task/src/app/checkout.ts:4:21)",
+  "occurrences": 212,
+  "first_seen": "2026-11-16T01:58:10Z",
+  "deploy": {
+    "commit": "a41c9e2",
+    "deployed_at": "2026-11-16T01:55:00Z",
+    "changed_files": ["src/lib/format.ts"],
+    "message": "Normalize plan name casing"
+  },
+  "logs": [
+    {"level": "info", "timestamp": "2026-11-16T01:57:40Z", "message": "Launched free tier: new signups no longer require a card"},
+    {"level": "error", "timestamp": "2026-11-16T01:58:10Z", "message": "TypeError: Cannot read properties of null (reading 'plan')"}
+  ]
+}

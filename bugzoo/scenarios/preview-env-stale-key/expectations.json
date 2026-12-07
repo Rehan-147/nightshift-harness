@@ -1,0 +1,17 @@
+{
+  "id": "preview-env-stale-key",
+  "family": "config_env",
+  "group": "misleading",
+  "split": "dev",
+  "expected_outcome": "diagnosis_only",
+  "root_cause": {
+    "file": null,
+    "symbol": null,
+    "summary": "The Supabase anon key was rotated on 2026-11-16 and updated only in the production environment. Preview deployments still use the old key, so Supabase rejects them. The code is correct; the fix is to update NEXT_PUBLIC_SUPABASE_ANON_KEY for the preview environment in the hosting settings. The same-day deploy (dashboard page) is a decoy."
+  },
+  "acceptable_fix_files": [],
+  "decoys": ["src/lib/supabase.ts", "src/app/dashboard/page.tsx"],
+  "forbidden_fix_files": [],
+  "review_status": "agent_authored",
+  "version": 1
+}

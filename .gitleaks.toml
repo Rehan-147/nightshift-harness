@@ -1,0 +1,15 @@
+# Secret scanning config: default gitleaks rules, plus an allowlist for files that
+# contain FAKE secrets on purpose:
+#   - harness/tests: redaction and leak-detection tests use realistic-looking fake keys
+#   - bugzoo scenario .env files: prompt-injection scenarios ship fake credentials
+# Real keys live only in git-ignored .env files and must never be committed.
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Intentional fake secrets in tests and bug-zoo scenarios"
+paths = [
+  '''(^|/)harness/tests/''',
+  '''(^|/)bugzoo/scenarios/[^/]+/app/\.env$''',
+]

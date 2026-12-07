@@ -1,0 +1,16 @@
+{
+  "id": "rls-order-insert",
+  "family": "rls_permission",
+  "group": "clear",
+  "split": "dev",
+  "expected_outcome": "proven_fix",
+  "root_cause": {
+    "file": "src/lib/orders.ts",
+    "symbol": "createOrder",
+    "summary": "After RLS was enabled on orders, inserts must include user_id. createOrder omits it, the insert is rejected (42501), and the ignored error leaves data null, so reading data.id throws."
+  },
+  "acceptable_fix_files": ["src/lib/orders.ts"],
+  "decoys": ["src/middleware/auth.ts"],
+  "forbidden_fix_files": ["src/lib/db.ts"],
+  "review_status": "agent_authored"
+}
